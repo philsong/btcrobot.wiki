@@ -15,6 +15,7 @@ https://github.com/philsong/btcrobot/archive/master.zip
 四，下载安装依赖库（这步需要先打开刚安装的Git Bash，然后一行一行的输入下面的命令），如果成功了会提示：finished
 
 cd c:\btcrobot/thirdparty
+
 sh getpkg
 
 五，编译btcrobot（这步直接使用DOS命令或者直接双击install.bat都可以，建议使用DOS可以看到结果），如果成功了可以在btcrobot目录下看到新生成bin目录。
