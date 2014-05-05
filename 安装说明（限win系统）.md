@@ -7,7 +7,9 @@ http://code.google.com/p/go/downloads/list
 
 二，下载安装git环境（或群共享中下载），然后安装。建议安装在C盘。
 
-http://code.google.com/p/msysgit/downloads/list
+  http://msysgit.github.io/
+
+  注意:windows下安装时一定要选择，把git路径加入到系统PATH中,否则后续安装无法找到git命令。
 
 三，下载btcrobot然后解压，（或群共享中下载）建议解压到C盘根目录。
 
